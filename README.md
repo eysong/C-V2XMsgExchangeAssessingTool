@@ -31,7 +31,7 @@ This repository is a software tool to automatically measure and assess C-V2X mes
     ```
   - macOS
     ```
-    /bin/bash -c "$(curl -fsSL https://githubusercontent.com)"
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     brew install python@3.12
     ```
 2. Install Git
