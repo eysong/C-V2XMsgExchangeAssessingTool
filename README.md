@@ -78,20 +78,19 @@ This repository is a software tool to automatically measure and assess C-V2X mes
 ### Program Instructions
 There will be two different user input options: a pre-built user interface for simplicity or command line.
 #### GUI instructions
-   ![Screenshot of the layout of the GUI page](docs/img/latest_gui_page.png)
+   ![Screenshot of the layout of the GUI page](docs/img/GUI_homepage.png)
    1. Load the GUI program called ***GUI_pdml_comparison.py***
-   2. Click on the "Browse" button to select the appropriate PDML file as the sender
-   3. Select the appropriate vendor from the dropdown menu on the left
-   4. Repeat steps 1 and 2 for the Received PDML options
-   5. Run the result
-   6. You may save the result printed in the output box by clicking "Save as CSV"
+   2. Click on the "Browse" button or drag and drop the appropriate PDML files for the sending and receiving devices, respectively
+   3. Run the result by pressing the "Compare" button
+   4. You may save the result printed in the output box by clicking "Save as CSV"
+   5. The exported CSV may be opened in the subpage "Read CSV File" to see packets organized by message type
 
 -------OR-------
 
-#### The input will be via Command Prompt and is formatted this way: python main.py *vendor1* *transmitter_file_name.pdml* *vendor2* *received_file_name.pdml* > output.csv
+#### The input will be via Command Prompt and is formatted this way: python main.py *transmitter_file_path.pdml* *received_file_path.pdml* > output.csv
   - For instance:
     ```
-    python C-V2XMsgExchangeAssess.py cohda kap_obu2.pdml kapsch kap_rsu5.pdml > output.csv
+    python C-V2XMsgExchangeAssess.py tx-obu1.pdml rx-rsu1.pdml > output.csv
     ```
 
 ## Output Format
